@@ -1,8 +1,6 @@
 ## A Beginner's Guide to React.js
 React.js has emerged as a highly popular JavaScript library for building user interfaces. Developed by Facebook, React.js offers a component-based approach that enables developers to create reusable UI components and efficiently manage state. This beginner's guide aims to [introduce React.js](https://www.tutorialandexample.com/reactjs-tutorial), exploring its fundamental concepts and advantages.
 
-![reactjs](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhemant.hashnode.dev%2Fa-complete-beginner-guide-to-learn-and-get-started-with-react-js&psig=AOvVaw0Si2_BVwiRW5g-5XbUk2_s&ust=1685636022147000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCOjvtdX5n_8CFQAAAAAdAAAAABAE)
-
 ## What is React.js?
 
 React.js, also known as React, is an open-source JavaScript library designed for constructing user interfaces. It empowers developers to create reusable UI components that can be combined to build intricate user interfaces. React follows a declarative approach, where developers describe the desired UI structure, and React automatically updates the UI when the underlying data changes.
